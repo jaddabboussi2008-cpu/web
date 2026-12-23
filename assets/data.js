@@ -1027,6 +1027,75 @@ window.DM = {
       ]
     },
     {
+      "name": "NEVO HUNTER REEV",
+      "brand": "Nevo",
+      "body": "REEV double-cab pickup",
+      "warranty": "",
+      "blurb": "A pickup that always drives on electricity: the 2.0 turbo is a generator and never turns the wheels. Plug in for the daily run, fill up for the long one.",
+      "chips": [
+        "Range extender",
+        "4x4",
+        "Plug-in"
+      ],
+      "colors": [
+        {
+          "name": "Paint to be confirmed",
+          "hex": "#8a8f96",
+          "tbc": true
+        }
+      ],
+      "trims": [
+        {
+          "name": "4x4",
+          "price": "Price on request",
+          "specs": {
+            "Engine": "2.0L turbo range extender, generator only",
+            "Battery": "31.18 kWh lithium iron phosphate (LFP)",
+            "Power": "200 kW (272 hp)",
+            "Range": "1,000 km",
+            "Range basis": "Manufacturer claim, petrol and electric combined",
+            "Drive": "4x4, one motor per axle",
+            "Seats": "5"
+          },
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "NEVO Q05",
+      "brand": "Nevo",
+      "body": "Electric SUV",
+      "warranty": "",
+      "blurb": "The compact electric SUV of the Nevo range, with a 51.9 kWh battery and up to 506 km between charges on the CLTC cycle.",
+      "chips": [
+        "Electric",
+        "Front-wheel drive",
+        "DC fast charging"
+      ],
+      "colors": [
+        {
+          "name": "Paint to be confirmed",
+          "hex": "#8a8f96",
+          "tbc": true
+        }
+      ],
+      "trims": [
+        {
+          "name": "51.9 kWh",
+          "price": "Price on request",
+          "specs": {
+            "Battery": "51.9 kWh lithium iron phosphate (LFP)",
+            "Power": "161 hp (120 kW)",
+            "Range": "506 km",
+            "Range basis": "CLTC, the Chinese test cycle",
+            "Drive": "Front-wheel drive",
+            "Max speed": "160 km/h"
+          },
+          "features": []
+        }
+      ]
+    },
+    {
       "name": "DEEPAL G318 HYBRID",
       "brand": "Deepal",
       "body": "Electric off-roader",
@@ -1282,6 +1351,7 @@ window.DM = {
   ],
   "flagship": {
     "Changan": "UNI-K",
+    "Nevo": "NEVO HUNTER REEV",
     "Deepal": "DEEPAL G318 HYBRID",
     "Avatr": "AVATR 11"
   },
@@ -1347,6 +1417,8 @@ window.DM = {
     "CS95",
     "F70 HUNTER",
     "HUNTER PLUS",
+    "NEVO HUNTER REEV",
+    "NEVO Q05",
     "DEEPAL G318 HYBRID",
     "DEEPAL S05",
     "DEEPAL S07",

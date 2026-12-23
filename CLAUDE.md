@@ -1,6 +1,6 @@
 # Dabboussi Motors — site
 
-Dealer site for **Changan, Deepal and Avatr** in **Aruba, Bonaire and Curaçao**.
+Dealer site for **Changan, Nevo, Deepal and Avatr** in **Aruba, Bonaire and Curaçao**.
 Static: no framework, no build step, no server. `index.html` opens and runs.
 
 Read `README.md` first — it documents deploying, what data is real vs. placeholder,
@@ -12,7 +12,7 @@ and the pre-launch checklist. This file is the working agreement for editing the
 index.html        whole page — markup, copy, meta, JSON-LD
 assets/ds.css     Modernist design system: tokens + components. DO NOT EDIT.
 assets/site.css   house palette, layout, motion. :root block at top holds the vars.
-assets/data.js    19 vehicles, 3 showrooms, photo maps  ← the file a CMS replaces
+assets/data.js    21 vehicles, 3 showrooms, photo maps  ← the file a CMS replaces
 assets/site.js    state, rendering, interactions
 assets/map.js     showroom locator map (d3-geo + Natural Earth)
 photos/           117 files: paint renders, lifestyle shots, brandmark
@@ -73,7 +73,9 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
 5. Missing paint renders: CS95 White, UNI-K (4 of 5 paints), F70 Hunter Silver.
    These fall back to another colour of the same model, so a customer sees the
    right car in the wrong paint.
-6. Confirm pickup payload/towing figures against island homologation sheets.
+6. NEVO HUNTER REEV and NEVO Q05 are missing price, warranty, paints, equipment
+   and photographs. Their specs come from other markets' coverage; confirm them.
+7. Confirm pickup payload/towing figures against island homologation sheets.
 
 ## Run and deploy
 

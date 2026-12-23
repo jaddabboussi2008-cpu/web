@@ -9,7 +9,7 @@ index.html          the whole page — markup, copy, meta tags
 favicon.svg
 assets/ds.css       Modernist design system tokens and components (unchanged)
 assets/site.css     house palette, layout, motion
-assets/data.js      the 19 vehicles, showrooms, photo maps  ← the file a CMS replaces
+assets/data.js      the 21 vehicles, showrooms, photo maps  ← the file a CMS replaces
 assets/site.js      state, rendering, interactions
 assets/map.js       the showroom locator map
 photos/             113 photographs + the Avatr brandmark
@@ -137,7 +137,7 @@ so a stale link still opens something sensible.
 ## Search
 
 `index.html` carries a JSON-LD `AutoDealer` block: the three showrooms, the three brands,
-and all 19 models as `Offer`s with price, currency and fuel type. Fuel type is derived from
+and all 21 models as `Offer`s with price, currency and fuel type. Fuel type is derived from
 each model's own specs — the G318 and Avatr 07 are marked `Hybrid` rather than `Electric`,
 because both pair a combustion engine with a battery.
 
@@ -148,7 +148,7 @@ it whenever prices or the lineup change in `assets/data.js`.
 
 ## Changing things
 
-- **Prices, trims, paints, equipment** → `assets/data.js`. It is one array of 19 records;
+- **Prices, trims, paints, equipment** → `assets/data.js`. It is one array of 21 records;
   the shape is the contract the rest of the site reads. This is the file to swap for a
   CMS or API call when there is one.
 - **A model's lead photograph in the lineup** → `rowShot` in `assets/data.js`

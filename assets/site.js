@@ -219,7 +219,11 @@
 
     var asc = state.lineupSort === "asc";
     rows.sort(function (a, b) {
-      return (money(a.c.trims[0].price) - money(b.c.trims[0].price)) * (asc ? 1 : -1);
+      var pa = money(a.c.trims[0].price), pb = money(b.c.trims[0].price);
+      // "Price on request" reads as 0. It is not cheap, it is unknown, so a car
+      // without a figure sorts to the end whichever way the list is running.
+      if (!pa !== !pb) return pa ? -1 : 1;
+      return (pa - pb) * (asc ? 1 : -1);
     });
     return applySwaps(rows);
   }
@@ -276,7 +280,7 @@
         + '<div class="hero-coast-copy">'
         + '<div class="hero-rule" aria-hidden="true"></div>'
         + "<h1><span>Engineered in Chongqing.</span><span>Delivered, serviced and</span><span>warrantied here.</span></h1>"
-        + '<p class="hero-lede">Dabboussi Motors imports, sells and maintains the full Changan group range — Changan, Deepal and Avatr, from the Lumin city EV to the Avatr 11 — with factory-trained technicians, genuine parts held on the shelf, and 5 to 8 year warranties honoured at our own workshops.</p>'
+        + '<p class="hero-lede">Dabboussi Motors imports, sells and maintains the full Changan group range — Changan, Nevo, Deepal and Avatr, from the Lumin city EV to the Avatr 11 — with factory-trained technicians, genuine parts held on the shelf, and 5 to 8 year warranties honoured at our own workshops.</p>'
         + '<div class="hero-actions">'
         + '<a href="#lineup" class="btn btn-primary">See the lineup</a>'
         + '<a href="#configure" class="btn btn-ghost">Configure a vehicle</a>'
@@ -307,7 +311,7 @@
         '<section class="hero-ruled" style="background: var(--color-accent); color: var(--color-bg); max-width: none;">'
         + '<div style="max-width: 1240px; margin: 0 auto;">'
         + '<span class="hero-eyebrow" style="color: var(--color-bg);">' + esc(eyebrow) + "</span>"
-        + '<h1 style="max-width: 18ch;"><span>Nineteen models.</span><span>Six showrooms.</span><span>One workshop standard.</span></h1>'
+        + '<h1 style="max-width: 18ch;"><span>Twenty-one models.</span><span>Six showrooms.</span><span>One workshop standard.</span></h1>'
         + '<div class="hero-actions"><a href="#lineup" class="btn btn-ghost" style="color: var(--color-bg); border-color: var(--color-bg);">See the lineup</a></div>'
         + "</div></section>";
       return;
@@ -318,7 +322,7 @@
       + '<div class="hero-rule" aria-hidden="true"></div>'
       + '<span class="hero-eyebrow">' + esc(eyebrow) + "</span>"
       + "<h1><span>Engineered in Chongqing.</span><span>Delivered, serviced and</span><span>warrantied here.</span></h1>"
-      + '<p class="hero-lede">Dabboussi Motors imports, sells and maintains the full Changan group range — Changan, Deepal and Avatr, from the Lumin city EV to the Avatr 11 — with factory-trained technicians, genuine parts held on the shelf, and 5 to 8 year warranties honoured at our own workshops.</p>'
+      + '<p class="hero-lede">Dabboussi Motors imports, sells and maintains the full Changan group range — Changan, Nevo, Deepal and Avatr, from the Lumin city EV to the Avatr 11 — with factory-trained technicians, genuine parts held on the shelf, and 5 to 8 year warranties honoured at our own workshops.</p>'
       + '<div class="hero-actions">'
       + '<a href="#lineup" class="btn btn-primary">See the lineup</a>'
       + '<a href="#configure" class="btn btn-ghost">Configure a vehicle</a>'
@@ -537,7 +541,7 @@
         + '<span class="count">' + count + "</span></button>";
     }).join("");
 
-    brandHost.innerHTML = ["All", "Changan", "Deepal", "Avatr"].map(function (b) {
+    brandHost.innerHTML = ["All", "Changan", "Nevo", "Deepal", "Avatr"].map(function (b) {
       var active = state.lineupBrand === b;
       var n = CARS.filter(function (c) {
         return (b === "All" || c.brand === b) && (state.lineupBody === "All" || BODY_TEST[state.lineupBody](c));
@@ -570,7 +574,7 @@
       + '<div class="price-row">'
       + (x.trims[0].was ? '<span class="price-was">' + esc(x.trims[0].was) + "</span>" : "")
       + '<span class="price-now">' + esc(x.trims[0].price) + "</span>"
-      + '<span class="price-note">' + esc(x.warranty) + " warranty</span>"
+      + (x.warranty ? '<span class="price-note">' + esc(x.warranty) + " warranty</span>" : "")
       + "</div>"
       + '<div class="actions"><button type="button" class="btn btn-primary" data-pick="' + f.i + '">Configure this model</button></div>'
       + "</div></article>";
@@ -603,6 +607,15 @@
     if (/rear-wheel|\brwd\b/i.test(t)) return "Rear-wheel drive";
     if (/front-wheel|\bfwd\b/i.test(t)) return "Front-wheel drive";
     return clip(t, 16);
+  }
+
+  // A new model can arrive before its warranty terms, paints or equipment list
+  // do. These leave the gap out rather than printing an empty promise.
+  function brandLine(car) {
+    return car.brand + (car.warranty ? ", " + car.warranty + " warranty" : "");
+  }
+  function paintLine(color) {
+    return color.tbc ? "paint colours to be confirmed" : "paint, in " + color.name;
   }
 
   function specCells(car) {
@@ -754,12 +767,12 @@
       '<div class="render" data-render>' + stage(inline.shot, { alt: inline.photo ? c.car.name : c.car.name + " in " + c.color.name, cover: inline.photo }) + "</div>"
       + '<div class="configure-panel">'
       + '<div class="stack" style="gap: 8px;">'
-      + '<span class="panel-meta">' + esc(c.car.brand + ", " + c.car.warranty + " warranty") + "</span>"
+      + '<span class="panel-meta">' + esc(brandLine(c.car)) + "</span>"
       + "<h2>" + esc(c.car.name) + "</h2>"
       + '<p class="panel-blurb">' + esc(c.car.blurb) + "</p>"
       + "</div>"
       + '<div class="stack">'
-      + '<span class="step-label">Paint, in ' + esc(c.color.name) + "</span>"
+      + '<span class="step-label">' + esc(paintLine(c.color).replace(/^p/, "P")) + "</span>"
       + '<div class="swatches">' + swatchMarkup(c.car, false) + "</div>"
       + "</div>"
       + galleryMarkup(c.car, gallery)
@@ -818,7 +831,7 @@
 
       + '<div class="overlay-body">'
       + '<div class="overlay-head">'
-      + '<span class="panel-meta">' + esc(c.car.brand + ", " + c.car.warranty + " warranty") + "</span>"
+      + '<span class="panel-meta">' + esc(brandLine(c.car)) + "</span>"
       + "<h2>" + esc(c.car.name) + "</h2>"
       + "<p>" + esc(c.car.blurb) + "</p>"
       + "</div>"
@@ -826,7 +839,7 @@
       + '<div class="stack" style="gap: 16px;">'
       + '<span class="step-label">Step one: model</span>'
       + '<div class="filter-row">'
-      + ["All", "Changan", "Deepal", "Avatr"].map(function (b) {
+      + ["All", "Changan", "Nevo", "Deepal", "Avatr"].map(function (b) {
           return '<button type="button" class="brand-pill" data-config-brand="' + esc(b) + '"'
             + ' aria-pressed="' + (state.brand === b) + '">' + esc(b) + "</button>";
         }).join("")
@@ -844,7 +857,7 @@
       + '<div class="render" data-render>' + stage(frame.shot, { alt: frame.photo ? c.car.name + ", " + frame.shot.label : c.car.name + " in " + c.color.name, eager: true, cover: frame.photo }) + "</div>"
 
       + '<div class="stack" style="gap: 14px;">'
-      + '<span class="step-label">Step two: paint, in ' + esc(c.color.name) + "</span>"
+      + '<span class="step-label">Step two: ' + esc(paintLine(c.color)) + "</span>"
       + '<div class="paint-row">'
       + '<div class="swatch-grid">' + swatchMarkup(c.car, true) + "</div>"
       + galleryMarkup(c.car, gallery)
@@ -856,7 +869,7 @@
       + "</div>"
       + '<div class="stack" style="gap: 28px;">'
       + '<div class="stack" style="gap: 10px;"><span class="step-label">Specification</span>' + specs + "</div>"
-      + '<div class="stack" style="gap: 10px;"><span class="step-label">Equipment</span><ul class="equipment">' + equipment + "</ul></div>"
+      + (equipment ? '<div class="stack" style="gap: 10px;"><span class="step-label">Equipment</span><ul class="equipment">' + equipment + "</ul></div>" : "")
       + "</div></div>"
 
       + '<div class="summary">'
