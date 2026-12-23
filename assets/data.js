@@ -1548,6 +1548,7 @@ window.DM = {
     "DEEPAL G318 HYBRID|Yellow": "photos/g318-yellow.jpg"
   },
   "byModel": {
+    "NEVO HUNTER REEV": "photos/nevo-hunter-reev.jpg",
     "UNI-T": "photos/uni-t.jpg",
     "AVATR 11": "photos/avatr-11.jpg",
     "CS55 PLUS": "https://changan.az/wp-content/uploads/side-view-cs55.webp",

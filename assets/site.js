@@ -764,7 +764,7 @@
     var inline = frameShot(c.car, state.color, state.photo);
 
     host.innerHTML =
-      '<div class="render" data-render>' + stage(inline.shot, { alt: inline.photo ? c.car.name : c.car.name + " in " + c.color.name, cover: inline.photo }) + "</div>"
+      '<div class="render" data-render>' + stage(inline.shot, { alt: inline.photo ? c.car.name : c.car.name + (c.color.tbc ? "" : " in " + c.color.name), cover: inline.photo }) + "</div>"
       + '<div class="configure-panel">'
       + '<div class="stack" style="gap: 8px;">'
       + '<span class="panel-meta">' + esc(brandLine(c.car)) + "</span>"
@@ -854,7 +854,7 @@
         }).join("")
       + "</div></div>"
 
-      + '<div class="render" data-render>' + stage(frame.shot, { alt: frame.photo ? c.car.name + ", " + frame.shot.label : c.car.name + " in " + c.color.name, eager: true, cover: frame.photo }) + "</div>"
+      + '<div class="render" data-render>' + stage(frame.shot, { alt: frame.photo ? c.car.name + ", " + frame.shot.label : c.car.name + (c.color.tbc ? "" : " in " + c.color.name), eager: true, cover: frame.photo }) + "</div>"
 
       + '<div class="stack" style="gap: 14px;">'
       + '<span class="step-label">Step two: ' + esc(paintLine(c.color)) + "</span>"
