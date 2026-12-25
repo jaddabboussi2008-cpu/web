@@ -811,6 +811,7 @@ img { display: block; }
 }
 .panel-blurb { font-size: 15.5px; line-height: 25px; margin: 0; max-width: 48ch; color: rgba(244, 246, 249, 0.78); }
 .step-label { font-size: 14px; color: rgba(244, 246, 249, 0.7); }
+.paint-note { margin: 0; font-size: 13px; line-height: 18px; color: rgba(244, 246, 249, 0.72); }
 .stack { display: flex; flex-direction: column; gap: 12px; }
 
 .swatches { display: flex; flex-wrap: wrap; gap: 12px; }

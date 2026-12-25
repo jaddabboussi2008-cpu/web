@@ -617,6 +617,9 @@
   function paintLine(color) {
     return color.tbc ? "paint colours to be confirmed" : "paint, in " + color.name;
   }
+  function paintNote(car) {
+    return car.paintNote ? '<p class="paint-note">' + esc(car.paintNote) + "</p>" : "";
+  }
 
   function specCells(car) {
     var s = car.trims[0].specs || {};
@@ -774,6 +777,7 @@
       + '<div class="stack">'
       + '<span class="step-label">' + esc(paintLine(c.color).replace(/^p/, "P")) + "</span>"
       + '<div class="swatches">' + swatchMarkup(c.car, false) + "</div>"
+      + paintNote(c.car)
       + "</div>"
       + galleryMarkup(c.car, gallery)
       + (trims ? '<div class="stack" style="gap: 10px;"><span class="step-label">Level</span>' + trims + "</div>" : "")
@@ -861,7 +865,7 @@
       + '<div class="paint-row">'
       + '<div class="swatch-grid">' + swatchMarkup(c.car, true) + "</div>"
       + galleryMarkup(c.car, gallery)
-      + "</div></div>"
+      + "</div>" + paintNote(c.car) + "</div>"
 
       + '<div class="overlay-cols">'
       + '<div class="stack" style="gap: 28px;">'

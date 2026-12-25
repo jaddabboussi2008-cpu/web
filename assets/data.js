@@ -1037,11 +1037,23 @@ window.DM = {
         "4x4",
         "Plug-in"
       ],
+      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands.",
       "colors": [
         {
-          "name": "Paint to be confirmed",
-          "hex": "#8a8f96",
-          "tbc": true
+          "name": "Mecha Gray",
+          "hex": "#7d879a"
+        },
+        {
+          "name": "Alpine White",
+          "hex": "#e6e6e6"
+        },
+        {
+          "name": "Ash Black",
+          "hex": "#1b1b1c"
+        },
+        {
+          "name": "Pine Green",
+          "hex": "#5a5f38"
         }
       ],
       "trims": [
@@ -1072,11 +1084,31 @@ window.DM = {
         "Front-wheel drive",
         "DC fast charging"
       ],
+      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands.",
       "colors": [
         {
-          "name": "Paint to be confirmed",
-          "hex": "#8a8f96",
-          "tbc": true
+          "name": "Moonlight White",
+          "hex": "#eceded"
+        },
+        {
+          "name": "Moonlight Gray",
+          "hex": "#b9b8ab"
+        },
+        {
+          "name": "Cloud Veil Gray",
+          "hex": "#4f5359"
+        },
+        {
+          "name": "Deep Space Black",
+          "hex": "#1a1b1d"
+        },
+        {
+          "name": "Sunset Purple",
+          "hex": "#c0a9a5"
+        },
+        {
+          "name": "Whispering Pine Green",
+          "hex": "#b2c49f"
         }
       ],
       "trims": [
@@ -1369,6 +1401,16 @@ window.DM = {
     "DEEPAL S05": "photos/s05-feature-blue.jpg"
   },
   "gallery": {
+    "NEVO HUNTER REEV": [
+      { "src": "photos/nevo-hunter-reev.jpg", "label": "Front three-quarter" },
+      { "src": "photos/nevo-hunter-reev-charging.jpg", "label": "Charging port" },
+      { "src": "photos/nevo-hunter-reev-bed.jpg", "label": "Load bed" }
+    ],
+    "NEVO Q05": [
+      { "src": "photos/nevo-q05-coast.jpg", "label": "On the coast road" },
+      { "src": "photos/nevo-q05-beach.jpg", "label": "On the beach" },
+      { "src": "photos/nevo-q05-charging.jpg", "label": "Charging" }
+    ],
     "DEEPAL S07": [
       { "src": "photos/s07-side-building.jpg", "label": "Side profile" },
       { "src": "photos/s07-side-sea.jpg", "label": "By the sea" },
@@ -1433,6 +1475,8 @@ window.DM = {
     "DEEPAL S07": "object-fit: fill; object-position: center; width: 95%; height: 95%; display: block; margin: auto"
   },
   "rowFit": {
+    "NEVO HUNTER REEV": "scale-down",
+    "NEVO Q05": "cover",
     "CS75 PLUS": "cover",
     "CS95": "scale-down",
     "CS55 PLUS": "cover",
@@ -1445,6 +1489,8 @@ window.DM = {
     "AVATR 11": "scale-down"
   },
   "rowShot": {
+    "NEVO HUNTER REEV": "photos/nevo-hunter-reev.jpg",
+    "NEVO Q05": "photos/nevo-q05-coast.jpg",
     "CS75 PLUS": "photos/cs75-plus-pavilion.jpg",
     "CS95": "photos/cs95-lead.jpg",
     "CS55 PLUS": "photos/cs55-plus-lead.jpg",
@@ -1457,6 +1503,16 @@ window.DM = {
     "AVATR 11": "photos/avatr11-lead.jpg"
   },
   "byColor": {
+    "NEVO HUNTER REEV|Mecha Gray": "photos/nevo-hunter-reev-gray.jpg",
+    "NEVO HUNTER REEV|Alpine White": "photos/nevo-hunter-reev-white.jpg",
+    "NEVO HUNTER REEV|Ash Black": "photos/nevo-hunter-reev-black.jpg",
+    "NEVO HUNTER REEV|Pine Green": "photos/nevo-hunter-reev-green.jpg",
+    "NEVO Q05|Moonlight White": "photos/nevo-q05-white.jpg",
+    "NEVO Q05|Moonlight Gray": "photos/nevo-q05-moonlight-gray.jpg",
+    "NEVO Q05|Cloud Veil Gray": "photos/nevo-q05-gray.jpg",
+    "NEVO Q05|Deep Space Black": "photos/nevo-q05-black.jpg",
+    "NEVO Q05|Sunset Purple": "photos/nevo-q05-purple.jpg",
+    "NEVO Q05|Whispering Pine Green": "photos/nevo-q05-green.jpg",
     "CS95|White": "photos/cs95-white-side.jpg",
     "CS95|Black": "photos/cs95-black-side.jpg",
     "CS55 PLUS|Red": "photos/cs55-plus-red.jpg",
