@@ -74,13 +74,14 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
    These fall back to another colour of the same model, so a customer sees the
    right car in the wrong paint.
 6. NEVO HUNTER REEV and NEVO Q05 are missing price, warranty and equipment.
-   Their specs come from other markets' coverage; confirm them. Their paints and
+   Their specs come from other markets' coverage; confirm them. The Q05's paints and
    renders come from Changan Thailand and Indonesia: confirm the island colours,
    then delete `paintNote` from both records. The island Hunter is
-   Nevo-badged with roof rails, a sport bar and two-tone wheels (as
-   `nevo-hunter-reev.jpg`); its four paint renders are of the plainer Thai Deepal
-   truck with the badges retouched out. The right set exists at 470px on page 11 of
-   Changan South Africa's Hunter K50 REEV brochure: ask Changan for the originals,
+   Nevo-badged with roof rails, a sport bar and two-tone wheels. Its four paint
+   renders are AI enlargements of the 470px pictures on page 11 of Changan South
+   Africa's Hunter K50 REEV brochure, with invented wheel-cap logos and the green
+   truck's Deepal door lettering removed, tail-lights recoloured on white and black;
+   Olive Green has other wheels. Ask Changan for the originals, replace all four,
    then trim `paintNote` and drop `flagshipShot`. Paint names and the side, charging
    and load-bed photographs come from Changan South Africa. Get Changan's
    permission or its dealer media kit for these photographs; sources are in

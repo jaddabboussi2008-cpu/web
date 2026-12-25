@@ -1037,7 +1037,7 @@ window.DM = {
         "4x4",
         "Plug-in"
       ],
-      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands. The colour pictures show a plainer version: ours has roof rails and a sport bar, as in the photographs.",
+      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands. Olive Green is pictured with different wheels.",
       "colors": [
         {
           "name": "Mecha Gray",
