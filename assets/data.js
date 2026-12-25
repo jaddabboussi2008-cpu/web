@@ -1037,7 +1037,7 @@ window.DM = {
         "4x4",
         "Plug-in"
       ],
-      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands.",
+      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands. The colour pictures show a plainer version: ours has roof rails and a sport bar, as in the first photograph.",
       "colors": [
         {
           "name": "Mecha Gray",
@@ -1069,7 +1069,10 @@ window.DM = {
             "Drive": "4x4, one motor per axle",
             "Seats": "5"
           },
-          "features": []
+          "features": [
+            "Roof rails",
+            "Sport bar"
+          ]
         }
       ]
     },
@@ -1386,6 +1389,9 @@ window.DM = {
     "Nevo": "NEVO HUNTER REEV",
     "Deepal": "DEEPAL G318 HYBRID",
     "Avatr": "AVATR 11"
+  },
+  "flagshipShot": {
+    "NEVO HUNTER REEV": "photos/nevo-hunter-reev.jpg"
   },
   "featured": [
     "UNI-K",

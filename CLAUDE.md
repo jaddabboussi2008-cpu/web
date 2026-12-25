@@ -78,8 +78,9 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
    renders come from Changan Thailand and Indonesia: confirm the island colours,
    then delete `paintNote` from both records. The island Hunter is
    Nevo-badged; its side renders and load-bed photo are of the Thai Deepal truck
-   with the door lettering and wheel-cap logos retouched out, so wheels, roof rails
-   and sport bar may differ. Replace them with Nevo originals. Get Changan's
+   with the door lettering and wheel-cap logos retouched out, but the island truck
+   has roof rails, a sport bar and other wheels (as `nevo-hunter-reev.jpg`). Replace
+   them with Nevo originals, then trim `paintNote` and drop `flagshipShot`. Get Changan's
    permission or its dealer media kit for these photographs; sources are in
    `nevo-candidates/SOURCES.md` on the branch `claude/nevo-photo-candidates`.
 7. Confirm pickup payload/towing figures against island homologation sheets.

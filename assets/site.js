@@ -561,9 +561,11 @@
     var f = flagshipCar();
     if (!f) { host.innerHTML = ""; return; }
     var x = f.car;
+    // A model whose paint renders are not quite the car we sell leads with a photograph.
+    var lead = D.flagshipShot && D.flagshipShot[x.name];
     host.innerHTML =
       '<article class="flagship">'
-      + stage(shotFor(x, 0), { alt: x.name })
+      + stage(lead ? { src: lead, credit: null } : shotFor(x, 0), { alt: x.name })
       + '<div class="flagship-body">'
       + '<span class="flagship-kicker">The ' + esc(x.brand) + " flagship</span>"
       + "<h3>" + esc(x.name) + "</h3>"
