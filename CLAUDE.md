@@ -81,8 +81,8 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
    renders are AI enlargements of the 470px pictures on page 11 of Changan South
    Africa's Hunter K50 REEV brochure, with invented wheel-cap logos and the green
    truck's Deepal door lettering removed, tail-lights recoloured on white and black;
-   Olive Green has other wheels. Ask Changan for the originals, replace all four,
-   then trim `paintNote` and drop `flagshipShot`. Paint names and the side, charging
+   Olive Green wears the grey truck's wheels (the brochure shows black ones). Ask Changan for the originals, replace all four,
+   then drop `flagshipShot`. Paint names and the side, charging
    and load-bed photographs come from Changan South Africa. Get Changan's
    permission or its dealer media kit for these photographs; sources are in
    `nevo-candidates/SOURCES.md` on the branch `claude/nevo-photo-candidates`.
