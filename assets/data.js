@@ -1037,22 +1037,22 @@ window.DM = {
         "4x4",
         "Plug-in"
       ],
-      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands. The colour pictures show a plainer version: ours has roof rails and a sport bar, as in the first photograph.",
+      "paintNote": "Colours from Changan’s international range. Ask us which ones are coming to the islands. The colour pictures show a plainer version: ours has roof rails and a sport bar, as in the photographs.",
       "colors": [
         {
           "name": "Mecha Gray",
           "hex": "#7d879a"
         },
         {
-          "name": "Alpine White",
+          "name": "Feather White",
           "hex": "#e6e6e6"
         },
         {
-          "name": "Ash Black",
+          "name": "Elegant Black",
           "hex": "#1b1b1c"
         },
         {
-          "name": "Pine Green",
+          "name": "Olive Green",
           "hex": "#5a5f38"
         }
       ],
@@ -1409,6 +1409,7 @@ window.DM = {
   "gallery": {
     "NEVO HUNTER REEV": [
       { "src": "photos/nevo-hunter-reev.jpg", "label": "Front three-quarter" },
+      { "src": "photos/nevo-hunter-reev-side.jpg", "label": "Side, with roof rails and sport bar" },
       { "src": "photos/nevo-hunter-reev-charging.jpg", "label": "Charging port" },
       { "src": "photos/nevo-hunter-reev-bed.jpg", "label": "Load bed" }
     ],
@@ -1510,9 +1511,9 @@ window.DM = {
   },
   "byColor": {
     "NEVO HUNTER REEV|Mecha Gray": "photos/nevo-hunter-reev-gray.jpg",
-    "NEVO HUNTER REEV|Alpine White": "photos/nevo-hunter-reev-white.jpg",
-    "NEVO HUNTER REEV|Ash Black": "photos/nevo-hunter-reev-black.jpg",
-    "NEVO HUNTER REEV|Pine Green": "photos/nevo-hunter-reev-green.jpg",
+    "NEVO HUNTER REEV|Feather White": "photos/nevo-hunter-reev-white.jpg",
+    "NEVO HUNTER REEV|Elegant Black": "photos/nevo-hunter-reev-black.jpg",
+    "NEVO HUNTER REEV|Olive Green": "photos/nevo-hunter-reev-green.jpg",
     "NEVO Q05|Moonlight White": "photos/nevo-q05-white.jpg",
     "NEVO Q05|Moonlight Gray": "photos/nevo-q05-moonlight-gray.jpg",
     "NEVO Q05|Cloud Veil Gray": "photos/nevo-q05-gray.jpg",

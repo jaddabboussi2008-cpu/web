@@ -15,7 +15,7 @@ assets/site.css   house palette, layout, motion. :root block at top holds the va
 assets/data.js    21 vehicles, 3 showrooms, photo maps  ← the file a CMS replaces
 assets/site.js    state, rendering, interactions
 assets/map.js     showroom locator map (d3-geo + Natural Earth)
-photos/           142 files: paint renders, lifestyle shots, brandmark
+photos/           143 files: paint renders, lifestyle shots, brandmark
 ```
 
 No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoured
@@ -77,10 +77,12 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
    Their specs come from other markets' coverage; confirm them. Their paints and
    renders come from Changan Thailand and Indonesia: confirm the island colours,
    then delete `paintNote` from both records. The island Hunter is
-   Nevo-badged; its side renders and load-bed photo are of the Thai Deepal truck
-   with the door lettering and wheel-cap logos retouched out, but the island truck
-   has roof rails, a sport bar and other wheels (as `nevo-hunter-reev.jpg`). Replace
-   them with Nevo originals, then trim `paintNote` and drop `flagshipShot`. Get Changan's
+   Nevo-badged with roof rails, a sport bar and two-tone wheels (as
+   `nevo-hunter-reev.jpg`); its four paint renders are of the plainer Thai Deepal
+   truck with the badges retouched out. The right set exists at 470px on page 11 of
+   Changan South Africa's Hunter K50 REEV brochure: ask Changan for the originals,
+   then trim `paintNote` and drop `flagshipShot`. Paint names and the side, charging
+   and load-bed photographs come from Changan South Africa. Get Changan's
    permission or its dealer media kit for these photographs; sources are in
    `nevo-candidates/SOURCES.md` on the branch `claude/nevo-photo-candidates`.
 7. Confirm pickup payload/towing figures against island homologation sheets.
