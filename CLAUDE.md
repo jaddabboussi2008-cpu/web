@@ -15,7 +15,7 @@ assets/site.css   house palette, layout, motion. :root block at top holds the va
 assets/data.js    21 vehicles, 3 showrooms, photo maps  ← the file a CMS replaces
 assets/site.js    state, rendering, interactions
 assets/map.js     showroom locator map (d3-geo + Natural Earth)
-photos/           143 files: paint renders, lifestyle shots, brandmark
+photos/           144 files: paint renders, lifestyle shots, brandmark
 ```
 
 No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoured
@@ -81,8 +81,10 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
    renders are AI enlargements of the 470px pictures on page 11 of Changan South
    Africa's Hunter K50 REEV brochure, with invented wheel-cap logos and the green
    truck's Deepal door lettering removed, tail-lights recoloured on white and black;
-   Olive Green wears the grey truck's wheels (the brochure shows black ones). Ask Changan for the originals, replace all four,
-   then drop `flagshipShot`. Paint names and the side, charging
+   Olive Green wears the grey truck's wheels (the brochure shows black ones). Ask
+   Changan for the originals, replace all four, then drop `flagshipShot`. The lineup
+   photo, `nevo-hunter-reev-coast.jpg`, is `nevo-hunter-reev.jpg` set in an
+   AI-made coast scene: never caption it as a real place. Paint names and the side, charging
    and load-bed photographs come from Changan South Africa. Get Changan's
    permission or its dealer media kit for these photographs; sources are in
    `nevo-candidates/SOURCES.md` on the branch `claude/nevo-photo-candidates`.

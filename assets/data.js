@@ -1408,6 +1408,7 @@ window.DM = {
   },
   "gallery": {
     "NEVO HUNTER REEV": [
+      { "src": "photos/nevo-hunter-reev-coast.jpg", "label": "On the coast road" },
       { "src": "photos/nevo-hunter-reev.jpg", "label": "Front three-quarter" },
       { "src": "photos/nevo-hunter-reev-side.jpg", "label": "Side, with roof rails and sport bar" },
       { "src": "photos/nevo-hunter-reev-charging.jpg", "label": "Charging port" },
@@ -1482,7 +1483,7 @@ window.DM = {
     "DEEPAL S07": "object-fit: fill; object-position: center; width: 95%; height: 95%; display: block; margin: auto"
   },
   "rowFit": {
-    "NEVO HUNTER REEV": "scale-down",
+    "NEVO HUNTER REEV": "cover",
     "NEVO Q05": "cover",
     "CS75 PLUS": "cover",
     "CS95": "scale-down",
@@ -1496,7 +1497,7 @@ window.DM = {
     "AVATR 11": "scale-down"
   },
   "rowShot": {
-    "NEVO HUNTER REEV": "photos/nevo-hunter-reev.jpg",
+    "NEVO HUNTER REEV": "photos/nevo-hunter-reev-coast.jpg",
     "NEVO Q05": "photos/nevo-q05-coast.jpg",
     "CS75 PLUS": "photos/cs75-plus-pavilion.jpg",
     "CS95": "photos/cs95-lead.jpg",
