@@ -12,7 +12,7 @@ assets/site.css     house palette, layout, motion
 assets/data.js      the 21 vehicles, showrooms, photo maps  ← the file a CMS replaces
 assets/site.js      state, rendering, interactions
 assets/map.js       the showroom locator map
-photos/             143 photographs + the Avatr brandmark
+photos/             144 photographs + the Avatr brandmark
 ```
 
 ## Deploying

@@ -333,7 +333,7 @@
      One car at a time, filling the band. Advancing pushes the current car
      back into depth while the next arrives from further back and lands, and
      the marque's name is revealed on the page's own clip-path move as its car
-     settles. The three cars are one per brand, so the name is the thing that
+     settles. The four cars are one per brand, so the name is the thing that
      actually changes between slides, not a decoration.
 
      The stage is built once and then driven by class alone; it is deliberately
@@ -369,13 +369,13 @@
         + ' role="group" aria-roledescription="slide"'
         + ' aria-label="' + esc(x.name) + ", " + (n + 1) + " of " + cars.length + '">'
         + '<span class="zbrand">' + esc(x.brand) + "</span>"
-        // All three feature frames are 1600x900 with the car centred, so one
+        // All four feature frames are 1600x900 with the car centred, so one
         // cover crop holds them identically and the band has no letterbox.
         + stage(shot, { alt: x.name, eager: n === 0, cover: true })
         + '<span class="tile-body">'
         + '<span class="tile-kind">' + esc(x.body) + "</span>"
         + '<span class="tile-name">' + esc(x.name) + "</span>"
-        + '<span class="tile-price">From ' + esc(x.trims[0].price) + "</span>"
+        + '<span class="tile-price">' + (/^\$/.test(x.trims[0].price) ? "From " : "") + esc(x.trims[0].price) + "</span>"
         + "</span></button>";
     }).join("");
 

@@ -366,7 +366,7 @@ img { display: block; }
 .hero-bleed .hero-eyebrow { color: var(--color-bg); }
 .hero-bleed .hero-actions { pointer-events: auto; }
 
-/* ── Featured three ────────────────────────────────────────────────────── */
+/* ── Featured four ────────────────────────────────────────────────────── */
 
 .featured {
   background: var(--dark-1); color: var(--ink-dark);
@@ -428,7 +428,7 @@ img { display: block; }
   font-size: 26px; line-height: 1.1; letter-spacing: -0.02em;
 }
 .tile-price { font-size: 14px; color: rgba(244, 246, 249, 0.8); }
-/* ── Featured three — the depth stage ────────────────────────────────────
+/* ── Featured four — the depth stage ────────────────────────────────────
 
    A camera push, not a filmstrip: the car that is leaving travels back into
    depth and goes soft while the one arriving comes from further back still
@@ -455,7 +455,7 @@ img { display: block; }
     opacity 520ms ease,
     filter 620ms ease;
 }
-/* Only while the band is actually on screen, so three promoted layers are not
+/* Only while the band is actually on screen, so four promoted layers are not
    held for a section nobody has scrolled to. */
 .zstage.is-live .zslide { will-change: transform, opacity; }
 .zframe { display: grid; }
@@ -474,7 +474,7 @@ img { display: block; }
   transform: translateZ(-460px) scale(1);
   opacity: 0; pointer-events: none; z-index: 1;
 }
-@media (min-width: 720px) {
+@media (min-width: 720px) and (prefers-reduced-motion: no-preference) {
   .zstage:not(.no-blur) .zslide.is-back { filter: blur(12px); }
   .zstage:not(.no-blur) .zslide.is-out { filter: blur(8px); }
 }
@@ -521,9 +521,17 @@ img { display: block; }
   outline-offset: 2px;
   transition: background 180ms ease, border-color 180ms ease;
 }
+/* Four markers and three round buttons on one phone-width line. */
+@media (max-width: 480px) {
+  .zcontrols { gap: 6px; }
+  .zdots { gap: 0; margin-inline: 0; min-width: 0; }
+  .zdot { min-width: 24px; }
+  .zdot::after { width: 26px; }
+  .zbtn { flex: none; }
+}
 .zbtn:hover { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.55); }
 
-/* Reduced motion gets the band as a row: all three cars, nothing travelling,
+/* Reduced motion gets the band as a row: all four cars, nothing travelling,
    nothing to pause. The controls would drive an animation that never runs, so
    they are not shown. */
 @media (prefers-reduced-motion: reduce) {

@@ -1395,6 +1395,7 @@ window.DM = {
   },
   "featured": [
     "UNI-K",
+    "NEVO HUNTER REEV",
     "DEEPAL S05",
     "AVATR 11"
   ],
@@ -1403,6 +1404,7 @@ window.DM = {
   },
   "heroShot": {
     "UNI-K": "photos/uni-k-feature.jpg",
+    "NEVO HUNTER REEV": "photos/nevo-hunter-reev-feature.jpg",
     "AVATR 11": "photos/avatr11-feature.jpg",
     "DEEPAL S05": "photos/s05-feature-blue.jpg"
   },
