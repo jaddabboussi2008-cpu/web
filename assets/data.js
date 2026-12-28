@@ -200,10 +200,10 @@ window.DM = {
       "brand": "Changan",
       "body": "Compact SUV",
       "warranty": "5 year",
-      "blurb": "Three levels of the same compact SUV — pick the one that stops where your list of must-haves does.",
+      "blurb": "Two levels of the same compact SUV — pick the one that stops where your list of must-haves does.",
       "chips": [
         "1.5 Turbo",
-        "3 levels",
+        "2 levels",
         "5yr warranty"
       ],
       "colors": [
@@ -262,25 +262,6 @@ window.DM = {
             "Blind spot detection",
             "Parking assistance",
             "Leather seats"
-          ]
-        },
-        {
-          "name": "Level 3",
-          "price": "$19,995",
-          "was": "$24,995",
-          "specs": {
-            "Engine": "1.5L turbo",
-            "Transmission": "Automatic",
-            "Wheels": "18\" rims",
-            "Warranty": "5 years",
-            "Seats": "5"
-          },
-          "features": [
-            "Everything in Level 2",
-            "6-speaker sound system",
-            "Front radar",
-            "360° camera view",
-            "Electric driver seat"
           ]
         }
       ]
