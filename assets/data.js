@@ -121,8 +121,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 1 — Automatic",
-          "price": "$14,995",
-          "was": "$16,995",
+          "price": "$15,995",
+          "was": "$17,995",
           "specs": {
             "Engine": "1.5L petrol",
             "Transmission": "Automatic",
@@ -172,8 +172,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 2 — Automatic",
-          "price": "$16,750",
-          "was": "$18,750",
+          "price": "$17,995",
+          "was": "$19,995",
           "specs": {
             "Engine": "1.5L petrol",
             "Power": "107 hp / 146 Nm",
@@ -247,8 +247,8 @@ window.DM = {
         },
         {
           "name": "Level 2",
-          "price": "$18,995",
-          "was": "$22,495",
+          "price": "$20,750",
+          "was": "$22,750",
           "specs": {
             "Engine": "1.5L turbo",
             "Transmission": "Automatic",
@@ -321,8 +321,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 3 — Automatic",
-          "price": "$22,995",
-          "was": "$24,995",
+          "price": "$23,995",
+          "was": "$26,995",
           "specs": {
             "Engine": "1.5L turbo",
             "Power": "185 hp / 300 Nm",
@@ -465,8 +465,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 3",
-          "price": "$26,995",
-          "was": "$28,995",
+          "price": "$26,750",
+          "was": "$29,750",
           "specs": {
             "Engine": "1.5L turbo",
             "Power": "195 hp",
@@ -825,8 +825,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 2 — Automatic",
-          "price": "$25,995",
-          "was": "$28,995",
+          "price": "$26,995",
+          "was": "$29,995",
           "specs": {
             "Engine": "2.4L turbo gasoline",
             "Power": "210 hp / 390 Nm",
