@@ -73,8 +73,10 @@ No bundler, no npm runtime deps. Scripts are plain `<script>` tags, ES5-flavoure
 5. Missing paint renders: CS95 White, UNI-K (4 of 5 paints), F70 Hunter Silver.
    These fall back to another colour of the same model, so a customer sees the
    right car in the wrong paint.
-6. NEVO HUNTER REEV and NEVO Q05 are missing price, warranty and equipment.
-   Their specs come from other markets' coverage; confirm them. The Q05's paints and
+6. NEVO HUNTER REEV and NEVO Q05 are missing their equipment lists. Prices,
+   warranty, Hunter power, range and 0–100, and Q05 power, range and fast charging
+   match the dealer's December posters; the other specs come from other markets'
+   coverage, so confirm them. The poster brands the Hunter REEV as Deepal. The Q05's paints and
    renders come from Changan Thailand and Indonesia: confirm the island colours,
    then delete `paintNote` from both records. The island Hunter is
    Nevo-badged with roof rails, a sport bar and two-tone wheels. Its four paint

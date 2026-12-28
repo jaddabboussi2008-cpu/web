@@ -43,8 +43,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 1",
-          "price": "$11,750",
-          "was": "$13,750",
+          "price": "$12,750",
+          "was": "$14,750",
           "specs": {
             "Battery": "18 kWh lithium iron phosphate (LFP)",
             "Range": "190 km",
@@ -64,8 +64,8 @@ window.DM = {
         },
         {
           "name": "Level 2",
-          "price": "$13,750",
-          "was": "$15,750",
+          "price": "$13,995",
+          "was": "$15,995",
           "specs": {
             "Battery": "28 kWh lithium iron phosphate (LFP)",
             "Range": "301 km",
@@ -247,7 +247,7 @@ window.DM = {
         },
         {
           "name": "Level 2",
-          "price": "$20,750",
+          "price": "$18,995",
           "was": "$22,750",
           "specs": {
             "Engine": "1.5L turbo",
@@ -868,8 +868,8 @@ window.DM = {
       "trims": [
         {
           "name": "Level 3 — Automatic",
-          "price": "$29,995",
-          "was": "$33,995",
+          "price": "$30,995",
+          "was": "$34,995",
           "specs": {
             "Engine": "2.0L turbo gasoline",
             "Power": "226 hp / 390 Nm",
@@ -1011,7 +1011,7 @@ window.DM = {
       "name": "NEVO HUNTER REEV",
       "brand": "Nevo",
       "body": "REEV double-cab pickup",
-      "warranty": "",
+      "warranty": "8 year",
       "blurb": "A pickup that always drives on electricity: the 2.0 turbo is a generator and never turns the wheels. Plug in for the daily run, fill up for the long one.",
       "chips": [
         "Range extender",
@@ -1040,14 +1040,17 @@ window.DM = {
       "trims": [
         {
           "name": "4x4",
-          "price": "Price on request",
+          "price": "$41,995",
+          "was": "$45,995",
           "specs": {
             "Engine": "2.0L turbo range extender, generator only",
             "Battery": "31.18 kWh lithium iron phosphate (LFP)",
-            "Power": "200 kW (272 hp)",
-            "Range": "1,000 km",
-            "Range basis": "Manufacturer claim, petrol and electric combined",
+            "Power": "268 hp / 470 Nm",
+            "Range": "1,031 km",
+            "Range basis": "Petrol and electric combined",
+            "0–100 km/h": "7.9 s",
             "Drive": "4x4, one motor per axle",
+            "Warranty": "8 years",
             "Seats": "5"
           },
           "features": [
@@ -1061,7 +1064,7 @@ window.DM = {
       "name": "NEVO Q05",
       "brand": "Nevo",
       "body": "Electric SUV",
-      "warranty": "",
+      "warranty": "8 year",
       "blurb": "The compact electric SUV of the Nevo range, with a 51.9 kWh battery and up to 506 km between charges on the CLTC cycle.",
       "chips": [
         "Electric",
@@ -1098,14 +1101,17 @@ window.DM = {
       "trims": [
         {
           "name": "51.9 kWh",
-          "price": "Price on request",
+          "price": "$21,995",
+          "was": "$24,995",
           "specs": {
             "Battery": "51.9 kWh lithium iron phosphate (LFP)",
             "Power": "161 hp (120 kW)",
             "Range": "506 km",
             "Range basis": "CLTC, the Chinese test cycle",
             "Drive": "Front-wheel drive",
-            "Max speed": "160 km/h"
+            "Max speed": "160 km/h",
+            "Fast charging": "30–80% in 15 min",
+            "Warranty": "8 years"
           },
           "features": []
         }
